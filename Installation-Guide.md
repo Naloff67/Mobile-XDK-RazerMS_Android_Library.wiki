@@ -1,4 +1,4 @@
-**Welcome to the Mobile-XDK-RazerMS_Android_Studio wiki!** 
+**Welcome to the Mobile-XDK-RazerMS_Android_Java wiki!** 
 
 ## How to install !
 
@@ -261,6 +261,6 @@ Note : You can ignore other parameters and values not stated above and it will s
 
 ### The End
 
-That's it! You've successfully added the `Mobile-XDK-RazerMS_Android_Studio` package to your Java project and can now leverage its features within your application !
+That's it! You've successfully added the `Mobile-XDK-RazerMS_Android_Java` package to your Java project and can now leverage its features within your application !
 
 Note : If you ever get lost you can use the example project provided in this git so you can follow along.
