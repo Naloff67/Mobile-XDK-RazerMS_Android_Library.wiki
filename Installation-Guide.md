@@ -2,10 +2,20 @@
 
 ## How to install !
 
-1. first thing's first; Navigate to your Project Directory, edit your `build.gradle`(Module: app)  and `settings.gradle`: 
+How to install:
+1.	Navigate and locate to Your Project Directory:
 
-There are 2 files you need to add, below is an example of the files : 
+      a)	Edit the build.gradle (Module: app):
 
+      b)	Open the build.gradle file for your app module.
+
+      c)	Make any necessary changes or configurations.
+
+      d)	Update the settings.gradle:
+
+      e)	Locate and update the settings.gradle file.
+
+Remember, these two files are essential for your project setup. Here’s a simplified example:
 
 #### Sample :
 
@@ -212,7 +222,7 @@ protected void onActivityResult(int requestCode, int resultCode, Intent data)
 
 ## XDK built-in checksum validator caveats
 
-All XDK come with a built-in checksum validator to validate all incoming checksums and return the validation result through the mp_secured_verified parameter. However, this mechanism will fail and always return false if merchants are implementing the private secret key (which the latter is highly recommended and preferable.) If you would choose to implement the private secret key, you may ignore the mp_secured_verified and send the checksum back to your server for validation.
+All XDKs come with a built-in checksum validator to validate all incoming checksums and return the validation result through the mp_secured_verified parameter. However, this mechanism will fail and always return false if merchants implement the private secret key (which is highly recommended and preferable). If you choose to implement the private secret key, you may ignore the mp_secured_verified parameter and send the checksum back to your server for validation.
 
 
 ## Private Secret Key checksum validation formula
