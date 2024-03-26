@@ -3,6 +3,7 @@
 ## How to install !
 
 How to install:
+
 1.	Navigate and locate to Your Project Directory:
 
       a)	Edit the build.gradle (Module: app):
